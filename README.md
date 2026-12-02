@@ -1,8 +1,8 @@
 # Breakout Surfer
 
-[![Make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![Node](https://img.shields.io/badge/node-22%2B-green)](https://nodejs.org)
-[![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/sendycrypto67-lgtm/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/sendycrypto67-lgtm/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A tokenized-stock trading bot for the make.fun 24-hour stocks race. One idea,
 executed cleanly: buy the morning breakout, ride it with a pyramid top-up and
